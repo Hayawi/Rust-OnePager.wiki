@@ -50,4 +50,6 @@ impl DefaultBehaviour for FooBar {} // has access to meow even though it doesn't
 								   // implement the behaviour itself!
 ```
 
-| [Back - Structs]((https://github.com/Hayawi/Rust-OnePager/wiki/11-Structs)) | [Next - Collections]((https://github.com/Hayawi/Rust-OnePager/wiki/13-Collections)) |
+| [Back - Structs](https://github.com/Hayawi/Rust-OnePager/wiki/11-Structs) | [Next - Collections](https://github.com/Hayawi/Rust-OnePager/wiki/13-Collections) |
+| --- | --- |
+
