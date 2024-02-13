@@ -24,4 +24,5 @@ Rust guarantees memory safety at compile time!
 	println!("{}", x); // does not error, there's a guaranteed value!
 ```
 
-| [Back - Variables]((https://github.com/Hayawi/Rust-OnePager/wiki/01-Variables)) | [Next - Functions]((https://github.com/Hayawi/Rust-OnePager/wiki/03-Functions)) |
+| [Back - Variables](https://github.com/Hayawi/Rust-OnePager/wiki/01-Variables) | [Next - Functions](https://github.com/Hayawi/Rust-OnePager/wiki/03-Functions) |
+| --- | --- |
