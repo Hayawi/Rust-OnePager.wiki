@@ -21,5 +21,4 @@ fn main() {
 * **Threading** is useful when you need to have different streams of work simultaneously using **memory** and **CPU**, however if you just need to wait for **OS** or **IO** operations, **async await** might be the better choice to avoid **context-switching**!
 
 | [Back - Closures](https://github.com/Hayawi/Rust-OnePager/wiki/15-Closures) |
-| --- | --- |
-
+| --- |
