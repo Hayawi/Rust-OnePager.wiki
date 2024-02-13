@@ -26,3 +26,5 @@ fn do_stuff(x: &mut String) {
 }
 ```
 * It is important to note, *AT ANY GIVEN TIME* you can either have *ONE* **mutable reference** or *MULTIPLE* **immutable references**.
+
+| [Back - Ownership]((https://github.com/Hayawi/Rust-OnePager/wiki/09-Ownership)) | [Next - Structs]((https://github.com/Hayawi/Rust-OnePager/wiki/11-Structs)) |

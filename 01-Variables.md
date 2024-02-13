@@ -52,3 +52,5 @@ Variables have a [[scope]] for where and until when they can be used
 	   println!("{}", y); // prints hello
 	}
 ```
+
+| [Next - Memory Safety]((https://github.com/Hayawi/Rust-OnePager/wiki/02-MemorySafety)) |

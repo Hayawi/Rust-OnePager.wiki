@@ -17,3 +17,5 @@
 	* Has a max size of 32!
 	* Lives on the stack by default and are fixed size
 	* **Vec** or **slices** of **Vec** are used instead for unfixed size 
+
+| [Back - Scalar Types]((https://github.com/Hayawi/Rust-OnePager/wiki/05-ScalarTypes)) | [Next - Control Flow]((https://github.com/Hayawi/Rust-OnePager/wiki/07-ControlFlow)) |

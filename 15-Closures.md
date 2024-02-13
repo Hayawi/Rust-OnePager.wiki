@@ -28,3 +28,5 @@ v.iter()
    .filter(|x| {*x > 10}) // note the derefence as closures take a reference of x
    .fold(0, |acc, x| {acc + x}); // outputs 30!
 ```
+
+| [Back - Enums]((https://github.com/Hayawi/Rust-OnePager/wiki/14-Enums)) | [Next - Threading]((https://github.com/Hayawi/Rust-OnePager/wiki/16-Threading)) |

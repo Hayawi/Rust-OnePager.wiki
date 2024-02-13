@@ -32,3 +32,5 @@ let hi_value = map.remove("hi").unwrap();
 * **BinaryHeap** is like a **priority queue** that always pops off the max value!
 * **BTreeMap** and **BTreeSet** are alternate **binary tree** implementations of **Map** and **Set**
 	* Usually only used over the normal variants if you need the **map keys** or **set values** to always be *sorted*!
+
+| [Back - Traits]((https://github.com/Hayawi/Rust-OnePager/wiki/12-Traits)) | [Next - Enums]((https://github.com/Hayawi/Rust-OnePager/wiki/14-Enums)) |

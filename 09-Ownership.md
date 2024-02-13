@@ -27,3 +27,5 @@ let x = String::from("abc");
 do_stuff(x);
 println!("{}", x); // this will error as x has lost ownership of the data "abc"!
 ```
+
+| [Back - Strings]((https://github.com/Hayawi/Rust-OnePager/wiki/08-Strings)) | [Next - References and Borrowing]((https://github.com/Hayawi/Rust-OnePager/wiki/10-ReferencesAndBorrowing)) |

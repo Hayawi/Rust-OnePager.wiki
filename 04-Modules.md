@@ -23,3 +23,5 @@ main.rs
 * This is how you bring in any library into scope!
 * You can use `crates.io` to find new **packages** that aren't in the **std**
 * If you find a package you like, you can add it manually in the toml like `rand = 0.6.5`
+
+| [Back - Functions]((https://github.com/Hayawi/Rust-OnePager/wiki/03-Functions)) | [Next - Scalar Types]((https://github.com/Hayawi/Rust-OnePager/wiki/05-ScalarTypes)) |

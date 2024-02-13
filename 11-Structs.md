@@ -35,3 +35,5 @@ impl FooBar { // the impl block is when functions and methods are defined
 let foo_bar = FooBar::new();
 foo_bar.move();
 ```
+
+| [Back - References and Borrowing]((https://github.com/Hayawi/Rust-OnePager/wiki/10-ReferencesAndBorrowing)) | [Next - Traits]((https://github.com/Hayawi/Rust-OnePager/wiki/12-Traits)) |

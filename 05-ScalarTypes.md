@@ -30,3 +30,5 @@
 	* **character** is always 4 bytes (32 bits) which makes an **array** of **characters** a **ucs-4** or **utf-32** **string**
 	* **character** types are defined like `let x: char = 'a'` or even `let y: char = '😩'`
 	* **character** types are generally unused, as **string** types are **utf-8** and **character** types are not. **string** does not use **character** internally! Usually when you want to deal with a single character, it'll be a **string** and not a **character**
+
+| [Back - Modules]((https://github.com/Hayawi/Rust-OnePager/wiki/04-Modules)) | [Next - Compound Types]((https://github.com/Hayawi/Rust-OnePager/wiki/06-CompoundTypes)) |
