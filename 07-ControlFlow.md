@@ -80,4 +80,6 @@ let num = if a { "hi" } else { "hello" }; Replaces a ? "hi" : "hello" turnary
       }
 ```
 
-| [Back - Compound Types]((https://github.com/Hayawi/Rust-OnePager/wiki/06-CompoundTypes)) | [Next - Strings]((https://github.com/Hayawi/Rust-OnePager/wiki/08-Strings)) |
+| [Back - Compound Types](https://github.com/Hayawi/Rust-OnePager/wiki/06-CompoundTypes) | [Next - Strings](https://github.com/Hayawi/Rust-OnePager/wiki/08-Strings) |
+| --- | --- |
+
