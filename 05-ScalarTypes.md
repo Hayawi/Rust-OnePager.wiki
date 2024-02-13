@@ -31,4 +31,6 @@
 	* **character** types are defined like `let x: char = 'a'` or even `let y: char = '😩'`
 	* **character** types are generally unused, as **string** types are **utf-8** and **character** types are not. **string** does not use **character** internally! Usually when you want to deal with a single character, it'll be a **string** and not a **character**
 
-| [Back - Modules]((https://github.com/Hayawi/Rust-OnePager/wiki/04-Modules)) | [Next - Compound Types]((https://github.com/Hayawi/Rust-OnePager/wiki/06-CompoundTypes)) |
+| [Back - Modules](https://github.com/Hayawi/Rust-OnePager/wiki/04-Modules) | [Next - Compound Types](https://github.com/Hayawi/Rust-OnePager/wiki/06-CompoundTypes) |
+| --- | --- |
+
