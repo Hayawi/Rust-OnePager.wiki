@@ -29,4 +29,5 @@ v.iter()
    .fold(0, |acc, x| {acc + x}); // outputs 30!
 ```
 
-| [Back - Enums]((https://github.com/Hayawi/Rust-OnePager/wiki/14-Enums)) | [Next - Threading]((https://github.com/Hayawi/Rust-OnePager/wiki/16-Threading)) |
+| [Back - Enums](https://github.com/Hayawi/Rust-OnePager/wiki/14-Enums) | [Next - Threading](https://github.com/Hayawi/Rust-OnePager/wiki/16-Threading) |
+| --- | --- |
