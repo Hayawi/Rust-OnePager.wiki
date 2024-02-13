@@ -20,4 +20,6 @@ fn main() {
 * The **CPU** has to do an expensive **context-switch** when switching from running one **thread** to another. The more **threads** share a **CPU** core, the more overhead you will have to deal with when **content-switching**.
 * **Threading** is useful when you need to have different streams of work simultaneously using **memory** and **CPU**, however if you just need to wait for **OS** or **IO** operations, **async await** might be the better choice to avoid **context-switching**!
 
-| [Back - Closures]((https://github.com/Hayawi/Rust-OnePager/wiki/15-Closures)) |
+| [Back - Closures](https://github.com/Hayawi/Rust-OnePager/wiki/15-Closures) |
+| --- | --- |
+
