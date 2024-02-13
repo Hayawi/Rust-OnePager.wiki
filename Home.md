@@ -1,6 +1,7 @@
 [![Ceasefire Now](https://badge.techforpalestine.org/default)](https://techforpalestine.org/learn-more)
 
 Welcome to the Rust-OnePager wiki! 
+
 This wiki is meant to be read through in order as each concept builds upon the previous concept.
 
 | Quick Navigation |
