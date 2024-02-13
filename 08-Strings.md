@@ -32,4 +32,6 @@
 	* You can also use packages, like **unicode-segmentation** which have functions that can handle different **unicode graphemes**
 	* If using an **iterator** you can use the `.nth(3)` method to return a position at the **iterator**
 
-| [Back - Control Flow]((https://github.com/Hayawi/Rust-OnePager/wiki/07-ControlFlow)) | [Next - Ownership]((https://github.com/Hayawi/Rust-OnePager/wiki/09-Ownership)) |
+| [Back - Control Flow](https://github.com/Hayawi/Rust-OnePager/wiki/07-ControlFlow) | [Next - Ownership](https://github.com/Hayawi/Rust-OnePager/wiki/09-Ownership) |
+| --- | --- |
+
