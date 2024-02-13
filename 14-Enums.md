@@ -108,4 +108,6 @@ fn main() {
 }
 ```
 
-| [Back - Collections]((https://github.com/Hayawi/Rust-OnePager/wiki/13-Collections)) | [Next - Closures]((https://github.com/Hayawi/Rust-OnePager/wiki/15-Closures)) |
+| [Back - Collections](https://github.com/Hayawi/Rust-OnePager/wiki/13-Collections) | [Next - Closures](https://github.com/Hayawi/Rust-OnePager/wiki/15-Closures) |
+| --- | --- |
+
