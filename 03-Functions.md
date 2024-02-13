@@ -20,4 +20,6 @@ fn foo_bar() -> i8 {
 ```
 * A single rust function does not support variable number of argument of different types for the same argument, but [[macros]] do!
 
-| [Back - Memory Safety]((https://github.com/Hayawi/Rust-OnePager/wiki/02-MemorySafety)) | [Next - Modules]((https://github.com/Hayawi/Rust-OnePager/wiki/04-Modules)) |
+| [Back - Memory Safety](https://github.com/Hayawi/Rust-OnePager/wiki/02-MemorySafety) | [Next - Modules](https://github.com/Hayawi/Rust-OnePager/wiki/04-Modules) |
+| --- | --- |
+
